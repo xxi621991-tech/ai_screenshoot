@@ -1,0 +1,11 @@
+{
+  "save_dir": "D:/vscode/aidati/screenshots",
+  "format": "PNG",
+  "save_image": false,
+  "llm_output_dir": "D:/vscode/aidati/llm_outputs",
+  "window_width": 240,
+  "window_height": 180,
+  "topmost": true,
+  "enable_llm": true,
+  "use_visual_llm_config": true
+}

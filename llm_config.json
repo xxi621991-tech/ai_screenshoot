@@ -1,0 +1,6 @@
+{
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "api_key": "sk-ws-H.REREERD.l8jX.MEUCIHsqLiyRATtha_bHqwoi4QLSsjooz83NTPoYjGSkWvULAiEA3s2uKYYpYFvQamVkDrS6xvR3pXYl4UmvNoafb523Ru4",
+  "model": "qwen-omni-turbo",
+  "system_prompt": "直接给出答案"
+}
